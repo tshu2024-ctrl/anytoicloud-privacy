@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — AnyToiCloud</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1d1d1f;
+    --muted: #6e6e73;
+    --rule: #e5e5ea;
+    --accent: #0071e3;
+    --card: #f5f5f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161618;
+      --fg: #f5f5f7;
+      --muted: #98989d;
+      --rule: #2c2c2e;
+      --accent: #2997ff;
+      --card: #1f1f22;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 24px 96px;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+          "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  header { padding: 64px 0 8px; }
+  h1 { font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 12px; }
+  h2 {
+    font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted); margin: 48px 0 24px; padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+  h3 { font-size: 21px; letter-spacing: -0.01em; margin: 36px 0 10px; }
+  p, li { color: var(--fg); }
+  ul, ol { padding-left: 22px; }
+  li { margin: 8px 0; }
+  .updated { color: var(--muted); font-size: 15px; margin: 0; }
+  .lede {
+    background: var(--card); border-radius: 14px; padding: 20px 24px;
+    margin: 28px 0 0; font-size: 19px; line-height: 1.55;
+  }
+  .lede strong { font-weight: 600; }
+  nav { margin: 28px 0 0; font-size: 15px; }
+  nav a { color: var(--accent); text-decoration: none; margin-right: 18px; }
+  nav a:hover { text-decoration: underline; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--rule);
+    color: var(--muted); font-size: 14px;
+  }
+  code {
+    font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: var(--card); padding: 2px 6px; border-radius: 5px;
+  }
+  .contact {
+    background: var(--card); border-radius: 14px; padding: 20px 24px; margin: 20px 0 0;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Support</h1>
+    <p class="updated">AnyToiCloud 1.0 · Last updated August 25, 2026</p>
+    <nav><a href="#english">English</a><a href="#chinese">简体中文</a><a href="./">Privacy Policy</a></nav>
+    <p class="lede"><strong>AnyToiCloud</strong> is a macOS menu bar utility that backs up the folders
+    you choose, one way, into your own iCloud Drive.</p>
+  </header>
+
+  <h2 id="english">English</h2>
+
+  <h3>System requirements</h3>
+  <p>macOS 13.0 (Ventura) or later, on Apple silicon or Intel Macs. An active iCloud account with
+  iCloud Drive turned on is required.</p>
+
+  <h3>Getting started</h3>
+  <ol>
+    <li>AnyToiCloud runs in the menu bar and has no Dock icon. Click the iCloud icon in the menu
+    bar to open its panel.</li>
+    <li>Choose the backup destination the first time you use the app. You pick a folder inside your
+    own iCloud Drive in the standard macOS open panel.</li>
+    <li>Add the folders you want backed up. Each one is selected by you in the same open panel.</li>
+    <li>The app then watches those folders and copies new and changed files automatically.</li>
+  </ol>
+
+  <h3>Frequently asked questions</h3>
+
+  <p><strong>Is the backup one way?</strong> Yes. Files are only ever copied from your Mac into
+  iCloud Drive. The app never writes anything back into your source folders, and it never deletes
+  anything from the copy in iCloud.</p>
+
+  <p><strong>Why do I have to select folders manually?</strong> The app can only reach locations you
+  explicitly authorize in the macOS open panel. It does not scan your disk. Your authorizations are
+  remembered so you do not have to grant them again after a restart.</p>
+
+  <p><strong>How often does it sync?</strong> It watches the file system and syncs shortly after
+  changes are detected. Only new and modified files are copied, so repeat runs are fast.</p>
+
+  <p><strong>I can't find the icon in the menu bar.</strong> The app deliberately has no Dock icon.
+  If your menu bar is crowded, macOS may hide the icon; try quitting some other menu bar apps, or
+  widen the menu bar area. Confirm the app is running in Activity Monitor by searching for
+  <code>AnyToiCloud</code>.</p>
+
+  <p><strong>A folder shows an error or nothing gets copied.</strong> Check that iCloud Drive is
+  turned on in System Settings, that the destination has enough space, and that the source folder
+  still exists at the same path. Re-authorizing the backup destination in the app's window resolves
+  most access errors.</p>
+
+  <p><strong>Do I need Full Disk Access?</strong> Only for the version distributed directly from the
+  developer, and only if you back up protected locations such as Desktop or Documents. The Mac App
+  Store version never asks for it, because it relies solely on the folders you select.</p>
+
+  <p><strong>How do I uninstall it?</strong> Quit the app from its menu bar panel, then drag
+  <code>AnyToiCloud</code> from your Applications folder to the Trash. Files already copied into
+  iCloud Drive are left untouched, so delete them yourself if you no longer want them.</p>
+
+  <h3>Contact</h3>
+  <div class="contact">
+    <p>Questions, bug reports, and feature requests are welcome at
+    <a href="https://github.com/tshu2024-ctrl/anytoicloud-privacy/issues">GitHub Issues</a>.
+    Replies are usually sent within a few days.</p>
+    <p>To help diagnose a problem, please include your macOS version, the app version, and what you
+    were doing when it happened.</p>
+  </div>
+
+  <h2 id="chinese">简体中文</h2>
+
+  <h3>系统要求</h3>
+  <p>macOS 13.0（Ventura）或更高版本，支持 Apple 芯片与 Intel 机型。需要已登录 iCloud 账户并开启
+  iCloud Drive。</p>
+
+  <h3>快速上手</h3>
+  <ol>
+    <li>AnyToiCloud 常驻菜单栏，没有 Dock 图标。点击菜单栏的 iCloud 图标即可打开面板。</li>
+    <li>首次使用请先指定备份位置：在 macOS 标准打开面板中，选择你自己 iCloud Drive 里的目标文件夹。</li>
+    <li>添加需要备份的文件夹，同样由你在打开面板中亲自选择。</li>
+    <li>之后应用会自动监听这些文件夹，把新增和有改动的文件复制过去。</li>
+  </ol>
+
+  <h3>常见问题</h3>
+
+  <p><strong>备份是单向的吗？</strong>是。文件只会从你的 Mac 复制到 iCloud Drive，应用绝不会反向
+  写回源文件夹，也绝不会删除 iCloud 中已备份的内容。</p>
+
+  <p><strong>为什么必须手动选择文件夹？</strong>应用只能访问你在 macOS 打开面板中明确授权过的位置，
+  不会扫描你的磁盘。授权会被记住，重启后无需重复授权。</p>
+
+  <p><strong>多久同步一次？</strong>应用监听文件系统变化，检测到改动后很快开始同步。只复制新增和
+  修改过的文件，因此后续同步很快。</p>
+
+  <p><strong>在菜单栏找不到图标？</strong>本应用有意不显示 Dock 图标。如果菜单栏图标过多，macOS
+  可能会把它隐藏起来，可以先退出一些其他菜单栏应用。也可以打开"活动监视器"搜索
+  <code>AnyToiCloud</code> 确认它正在运行。</p>
+
+  <p><strong>某个文件夹报错或没有复制成功？</strong>请检查"系统设置"中 iCloud Drive 是否已开启、
+  目标位置空间是否充足、源文件夹是否还在原路径。大多数权限类错误，在应用窗口里重新授权一次备份位置
+  即可解决。</p>
+
+  <p><strong>需要"完全磁盘访问"权限吗？</strong>只有开发者官网直接分发的版本、且备份"桌面""文档"
+  等受系统保护的位置时才需要。Mac App Store 版本不会请求该权限，它完全依赖你选择的文件夹。</p>
+
+  <p><strong>如何卸载？</strong>在菜单栏面板中退出应用，然后把"应用程序"文件夹里的
+  <code>AnyToiCloud</code> 拖到废纸篓。已经复制到 iCloud Drive 的文件会原样保留，如果不再需要，
+  请自行删除。</p>
+
+  <h3>联系方式</h3>
+  <div class="contact">
+    <p>使用问题、故障反馈和功能建议，欢迎提交到
+    <a href="https://github.com/tshu2024-ctrl/anytoicloud-privacy/issues">GitHub Issues</a>，
+    通常会在几天内回复。</p>
+    <p>为便于排查，请附上你的 macOS 版本、应用版本，以及问题出现时你正在进行的操作。</p>
+  </div>
+
+  <footer>
+    AnyToiCloud — a macOS menu bar utility that backs up folders one way into iCloud Drive.<br>
+    <a href="./">Privacy Policy</a> · iCloud and macOS are trademarks of Apple Inc.
+    This app is not affiliated with Apple Inc.
+  </footer>
+</main>
+</body>
+</html>
